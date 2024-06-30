@@ -1,1 +1,1 @@
-[Wiki](https://github.com/YvensFaos/TheOneFramework/tree/main/Doc#:~:text=..-,Framework%20documentation.pdf,-adding%20documentation%20as)
+[Link to documentation PDF](https://github.com/YvensFaos/TheOneFramework/blob/main/Doc/Framework%20documentation.pdf)
